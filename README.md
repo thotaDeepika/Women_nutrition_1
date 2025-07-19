@@ -1,14 +1,28 @@
-# Fit For Her
+# 🍎 Women Nutrition Awareness Platform
 
-FitForHer Template is a modern website aimed at promoting balanced diets for girls and women. Our goal is to help you achieve a healthier lifestyle with custom diet plans, nutrition guides, and easy-to-follow healthy recipes.
+A responsive web platform designed to spread awareness about women's nutrition across different life stages—adolescence, pregnancy, menopause, and more. The platform includes tools like nutrient tracking, meal planning, expert Q&A, video resources, and a chatbot for interactive guidance.
 
-- **Custom Diet Plans**: Get personalized diet plans based on your goals.
-- **Nutrition Guides**: Learn more about healthy food choices and meal plans.
-- **Healthy Recipes**: Explore delicious and nutritious meals that are easy to prepare.
+🌐 **Live Site**: [https://deepikat11.github.io/Women_nutrition/](https://deepikat11.github.io/Women_nutrition/)
 
-## screenshots
+---
 
-![alt text](https://github.com/lizzymax96/Fit-For-Her/blob/main/screenshots/screenshot-web.png?raw=true)
+## ✨ Features
 
+- 📚 Informational pages on:
+  - Adolescence
+  - Pregnancy
+  - Menopause
+  - Common challenges
+- 🥗 **Meal Planning** tool
+- 📊 **Nutrient Tracking** module
+- 🤖 **Chatbot** for instant queries
+- 🎥 Embedded **videos** and expert sessions
+- 💬 Community **forums**
+- 📥 Resource **downloads**
+- 🔐 User login page (basic frontend)
 
-![alt text](https://github.com/lizzymax96/Fit-For-Her/blob/main/screenshots/screenshot-mobile.png?raw=true)
+## 🚀 Deployment
+
+This project is deployed using **GitHub Pages**.  
+Access it here:  
+🔗 [https://deepikat11.github.io/Women_nutrition/](https://deepikat11.github.io/Women_nutrition/)
