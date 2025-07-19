@@ -1,4 +1,4 @@
-# 🍎 Women Nutrition Awareness Platform
+# Wellness for Every Woman, At Every Stage
 
 A responsive web platform designed to spread awareness about women's nutrition across different life stages—adolescence, pregnancy, menopause, and more. The platform includes tools like nutrient tracking, meal planning, expert Q&A, video resources, and a chatbot for interactive guidance.
 
@@ -6,9 +6,9 @@ A responsive web platform designed to spread awareness about women's nutrition a
 
 ---
 
-## ✨ Features
+## Features
 
-- 📚 Informational pages on:
+- Informational pages on:
   - Adolescence
   - Pregnancy
   - Menopause
